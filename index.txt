@@ -1,0 +1,177 @@
+﻿<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comparativa Arquitectura Romànica i Gòtica</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Comparativa: Arquitectura Romànica i Gòtica</h1>
+      <p class="subtitle">Anàlisi basada en fonts acadèmiques d'Història de l'Art</p>
+    </header>
+
+
+    <main>
+      <table id="comparisonTable">
+        <thead>
+          <tr>
+            <th>Element</th>
+            <th>Romànic (Sant Climent de Taüll)</th>
+            <th>Gòtic (Catedral de Girona)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Planta</td>
+            <td>Planta de creu llatina o basilical, més petita i compacta.</td>
+            <td>Planta de creu llatina amb una nau única (la més ampla del món gòtic a Girona).</td>
+          </tr>
+          <tr>
+            <td>Murs</td>
+            <td>Murs molt gruixuts i massissos per suportar el pes.</td>
+            <td>Murs més prims gràcies als contraforts i arcbotants.</td>
+          </tr>
+          <tr>
+            <td>Finestres</td>
+            <td>Poques, estretes i petites; interiors foscos.</td>
+            <td>Grans vitralls i rosasses amb molta llum natural.</td>
+          </tr>
+          <tr>
+            <td>Arcs</td>
+            <td>Arc de mig punt (semicircular).</td>
+            <td>Arc apuntat (ogival), permet major alçada.</td>
+          </tr>
+          <tr>
+            <td>Portalades</td>
+            <td>Senzilles amb timpà esculpit.</td>
+            <td>Monumentals amb escultures i arquivoltes.</td>
+          </tr>
+        </tbody>
+      </table>
+
+
+      <div class="actions">
+        <button onclick="highlightDifferences()">Destacar diferències</button>
+        <button onclick="resetTable()">Restablir</button>
+      </div>
+    </main>
+
+
+    <footer>
+      <p>Elaboració pròpia a partir de diverses fonts acadèmiques d'Història de l'Art.</p>
+    </footer>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+/* ================= CSS (styles.css) ================= */
+
+
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #eef2f7;
+  margin: 0;
+  padding: 20px;
+}
+
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+
+header h1 {
+  margin: 0;
+  text-align: center;
+}
+
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+
+th, td {
+  padding: 14px;
+  border-bottom: 1px solid #ddd;
+}
+
+
+th {
+  background: #1f3c88;
+  color: white;
+}
+
+
+tr:hover {
+  background: #f5f8ff;
+}
+
+
+.actions {
+  margin-top: 20px;
+  text-align: center;
+}
+
+
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #1f3c88;
+  color: white;
+  cursor: pointer;
+}
+
+
+button:hover {
+  background: #163172;
+}
+
+
+footer {
+  margin-top: 25px;
+  text-align: center;
+  font-size: 0.9em;
+  color: #555;
+}
+
+
+/* ================= JS (script.js) ================= */
+
+
+function highlightDifferences() {
+  const rows = document.querySelectorAll("tbody tr");
+  rows.forEach(row => {
+    row.style.backgroundColor = "#ffeaa7";
+  });
+}
+
+
+function resetTable() {
+  const rows = document.querySelectorAll("tbody tr");
+  rows.forEach(row => {
+    row.style.backgroundColor = "";
+  });
+}
